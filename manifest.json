@@ -1,0 +1,21 @@
+{
+  "name": "Spark Team",
+  "short_name": "Spark Team",
+  "description": "Spark Team — منصة طلابية للروابط اليومية السريعة، الخطط الدراسية التفاعلية، ومصادر المواد الجامعية.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#FF8811",
+  "background_color": "#FFFBF7",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
